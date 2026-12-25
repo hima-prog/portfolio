@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hima Harshitha Janjanam | AI/ML Portfolio</title>
+  <meta name="description" content="Portfolio of Hima Harshitha Janjanam, a B.Tech AI and ML student. Projects in NLP, computer vision and machine learning, internships, skills and résumé.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hima Harshitha Janjanam | AI/ML Portfolio">
+  <meta property="og:description" content="B.Tech AI and ML student. Academic projects, internships and skills. Open to internships and full-time roles.">
+  <meta property="og:image" content="assets/profile.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    /* Set the theme before the page paints, so it does not flash. */
+    (function () {
+      var t;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light') t = 'dark';      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="logo" href="#home" aria-label="Home">HHJ</a>
+      <ul class="menu" id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn primary small resume-link" href="assets/resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a>
+      <button class="icon-btn" id="themeBtn" type="button"></button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <p id="loadError" class="load-error wrap" role="alert" hidden></p>
+    <noscript><p class="load-error wrap">Please turn on JavaScript to view this portfolio, or <a href="assets/resume.pdf">open the résumé</a>.</p></noscript>
+
+    <section id="home" class="hero wrap" data-section></section>
+    <section id="projects" class="section wrap" data-section></section>
+    <section id="about" class="section wrap" data-section></section>
+    <section id="skills" class="section wrap" data-section></section>
+    <section id="internships" class="section wrap" data-section></section>
+    <section id="training" class="section wrap" data-section></section>
+    <section id="education" class="section wrap" data-section></section>
+    <section id="achievements" class="section wrap" data-section></section>
+    <section id="contact" class="section wrap" data-section></section>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top" hidden>↑</button>
+
+  <dialog id="modal" class="modal" aria-labelledby="modalTitle"></dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

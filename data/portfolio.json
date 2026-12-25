@@ -1,0 +1,136 @@
+{
+  "lastUpdated": "2026-12-24",
+  "identity": {
+    "name": "Hima Harshitha Janjanam",
+    "initials": "HHJ",
+    "headline": "Entry-Level AI/ML Professional",
+    "rolesLabel": "Seeking roles as",
+    "roles": ["AI Engineer", "Machine Learning Engineer", "AI/ML Engineer", "AI Application Developer"],
+    "intro": "I am an AI/ML student interested in building intelligent applications and machine learning solutions to solve real-world problems using Python and emerging technologies.",
+    "badge": "Open to internships and full-time opportunities",
+    "location": "Open to all locations and remote work",
+    "photo": "assets/profile.jpg",
+    "photoAlt": "Portrait of Hima Harshitha Janjanam",
+    "resume": "assets/resume.pdf",
+    "resumeDownloadName": "Hima_Harshitha_Janjanam_Resume.pdf"
+  },
+  "contact": {
+    "email": "himajanjanam2006@gmail.com",
+    "phone": "",
+    "github": "https://github.com/hima-prog",
+    "linkedin": "https://www.linkedin.com/in/hima-harshitha-janjanam-812aa9331",
+    "formspreeEndpoint": "",
+    "text": "I am open to internships and full-time opportunities. You can email me or connect with me on LinkedIn."
+  },
+  "highlights": ["Python · SQL · Java", "ML · NLP · Computer Vision", "Two AI/ML internships", "Three academic projects"],
+  "projects": [
+    {
+      "title": "Sentiment Analysis using NLP",
+      "domain": "NLP / Machine Learning",
+      "tags": ["ML", "NLP"],
+      "image": "assets/projects/sentiment.svg",
+      "problem": "Understanding the sentiment expressed in movie reviews and automatically classifying them as positive or negative.",
+      "solution": "Developed a sentiment classification system using text preprocessing, TF-IDF feature extraction and Logistic Regression on the IMDB Movie Reviews dataset (50,000 reviews).",
+      "features": ["Text preprocessing", "TF-IDF feature extraction", "Positive and negative sentiment classification"],
+      "stack": ["Python", "NLP", "TF-IDF", "Logistic Regression", "Scikit-learn"],
+      "evaluation": "Confusion Matrix and ROC-AUC.",
+      "contribution": "",
+      "limitations": "Reviews are classified only as positive or negative. Performance figures are not listed here.",
+      "links": { "github": "", "demo": "" }
+    },
+    {
+      "title": "YOLOv8-Based Object Detection",
+      "domain": "Deep Learning / Computer Vision",
+      "tags": ["DL", "Computer Vision"],
+      "image": "assets/projects/detection.svg",
+      "problem": "Detecting and identifying objects from images using an object detection model.",
+      "solution": "Developed an object detection system using YOLOv8n and a custom Roboflow dataset.",
+      "features": ["Custom dataset integration", "Object detection pipeline", "Confidence-score analysis"],
+      "stack": ["Python", "YOLOv8n", "OpenCV", "NumPy", "Roboflow", "Google Colab"],
+      "evaluation": "Precision, Recall, mAP and confidence-score analysis.",
+      "contribution": "",
+      "limitations": "Detection accuracy and other numerical results are not listed here.",
+      "links": { "github": "", "demo": "" }
+    },
+    {
+      "title": "Mall Customer Segmentation using K-Means Clustering",
+      "domain": "Machine Learning / Unsupervised Learning",
+      "tags": ["ML"],
+      "image": "assets/projects/clusters.svg",
+      "problem": "Grouping customers based on their annual income and spending score to understand customer behaviour.",
+      "solution": "Applied K-Means clustering to segment customers into 5 clusters, using the Elbow Method to choose the number of clusters.",
+      "features": ["Customer segmentation", "Elbow Method for selecting clusters", "Cluster quality evaluation"],
+      "stack": ["Python", "Pandas", "NumPy", "Matplotlib", "Scikit-learn"],
+      "evaluation": "Silhouette Score and Calinski-Harabasz Index.",
+      "contribution": "",
+      "limitations": "Segmentation is based on two attributes only: annual income and spending score.",
+      "links": { "github": "", "demo": "" }
+    }
+  ],
+  "about": {
+    "paragraphs": [
+      "I am a final-year B.Tech student specializing in Artificial Intelligence and Machine Learning at Dhanekula Institute of Engineering and Technology.",
+      "I have a foundation in Python, SQL, Java, Machine Learning, Deep Learning, NLP and Computer Vision. I have worked on academic projects involving sentiment analysis, object detection and customer segmentation, and gained practical exposure through internships, technical training and hackathon participation.",
+      "I enjoy exploring new technologies, researching different approaches and developing solutions for real-world problems."
+    ],
+    "approachTitle": "How I approach problems",
+    "approach": "I prefer understanding the problem first, researching possible approaches, analysing the data and implementing a suitable solution. I believe in continuous learning, practical implementation and improving my technical skills through projects.",
+    "goalTitle": "What I am working towards",
+    "goal": "I want to build a career in Artificial Intelligence and Machine Learning, work on meaningful real-world applications and keep improving my technical and problem-solving abilities.",
+    "interests": ["Artificial Intelligence", "Machine Learning", "Deep Learning", "Natural Language Processing", "Computer Vision", "Data Analysis", "Intelligent Applications", "Emerging AI Technologies"]
+  },
+  "skills": [
+    { "category": "Programming", "items": ["Python", "SQL", "Java"] },
+    { "category": "Data Analysis and Visualization", "items": ["Pandas", "NumPy", "Matplotlib"] },
+    { "category": "Machine Learning", "items": ["Machine Learning", "Scikit-learn", "Logistic Regression", "K-Means Clustering"] },
+    { "category": "Deep Learning", "items": ["Deep Learning", "YOLOv8"] },
+    { "category": "Natural Language Processing", "items": ["NLP", "Text Preprocessing", "TF-IDF", "Sentiment Analysis"] },
+    { "category": "Computer Vision", "items": ["OpenCV", "Object Detection"] },
+    { "category": "Professional Skills", "items": ["Problem Solving", "Teamwork", "Communication", "Adaptability", "Continuous Learning", "Research and Exploration"] }
+  ],
+  "internships": [
+    {
+      "role": "Machine Learning Intern",
+      "organization": "APP Genesis Soft Solutions Pvt. Ltd.",
+      "duration": "11 May 2026 – 16 July 2026",
+      "points": [
+        "Successfully completed a short-term Machine Learning internship with a project.",
+        "Gained practical exposure to machine learning concepts and project-based implementation.",
+        "Organized in collaboration with Andhra Pradesh State Council of Higher Education."
+      ]
+    },
+    {
+      "role": "Artificial Intelligence Intern",
+      "organization": "GenZ Educate Wing (MSME)",
+      "duration": "May 2025 – July 2025",
+      "points": [
+        "Completed an internship focused on Artificial Intelligence and practical learning.",
+        "Gained exposure to AI/ML concepts and project-based activities."
+      ]
+    }
+  ],
+  "training": [
+    {
+      "provider": "Calibo AI Academy",
+      "program": "Six-Month AI Training Program",
+      "category": "Technical Training",
+      "note": "This is a training program, not employment or an internship."
+    }
+  ],
+  "education": [
+    { "degree": "B.Tech — Computer Science and Engineering (AI & ML)", "institution": "Dhanekula Institute of Engineering and Technology", "year": "2023–2027", "score": "CGPA: 8.3" },
+    { "degree": "Intermediate", "institution": "Narayana Junior College", "year": "2023", "score": "CGPA: 9.09" },
+    { "degree": "High School", "institution": "Atkinson Senior Secondary School", "year": "2021", "score": "Percentage: 65%" }
+  ],
+  "certifications": [
+    "Google Cloud Career Launchpad — Data Analytics Track",
+    "Machine Learning — Simplilearn SkillUp",
+    "Software Testing — NPTEL",
+    "Fundamentals of AI and Machine Learning — Infosys Springboard"
+  ],
+  "achievements": [
+    "Second Prize — State-Level Auto Body Repair Competition",
+    "Participant — Open Source Hackathon, Enginow"
+  ],
+  "github": { "username": "hima-prog", "showRepositories": true, "maxRepositories": 6 }
+}
